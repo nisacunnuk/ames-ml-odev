@@ -2,8 +2,8 @@
 
 BMM4111 Makine Öğrenmesi dönem ödevi: **aynı veri kümesi üzerinde üç farklı öğrenme görevi** (sınıflandırma, regresyon, kümeleme) ve bunları kapsayan bir veri sızıntısı denetimi.
 
-- Öğrenci AD SOYAD: Nisanur Cünnük
-- Öğrenci No: 202313709047
+- AD SOYAD: Nisanur Cünnük
+- No: 202313709047
 
 ## Veri kümesi
 
